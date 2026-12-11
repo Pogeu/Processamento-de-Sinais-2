@@ -1,43 +1,23 @@
 # Processamento de Sinais II
 
-Repositório para as praticas das aulas de Processamento de Sinais 2 do professor Gabriel Matos Araujo
-## Organização
+Soluções das listas práticas de **Processamento de Sinais II (GELE7320)**, do curso de Engenharia Eletrônica do CEFET/RJ, ministrada pelo professor Gabriel Matos Araujo. Os notebooks reúnem código, figuras e comentários sobre os resultados dos exercícios.
 
-```text
-2026_2_pedro_batsos_l1_v1/
-├── lista_1/
-│   ├── lista_1.pdf
-│   └── 2026_2_pedro_batsos_l1_v1.ipynb
-├── data/
-│   ├── dataset.zip                   # Dataset compartilhado
-│   └── dataset/                      # Dataset extraído
-├── requirements.txt
-└── README.md
-```
+## Listas
 
-> [!IMPORTANT] 
-> As próximas listas devem receber sua própria pasta, seguindo o mesmo padrão:
-> ```text
-> lista_2/lista_2.pdf
-> lista_2/2026_2_pedro_batsos_l2_v1.ipynb
-> 
-> lista_3/lista_3.pdf
-> lista_3/2026_2_pedro_batsos_l3_v1.ipynb
-> ```
+| Lista | Conteúdo | Enunciado | Notebooks |
+| --- | --- | --- | --- |
+| **1 · Questões 1 a 14** | Amostragem, quantização, brilho e contraste, redução de ruído, histogramas, canais de cor e binarização. | [PDF](lista_1/lista_1.pdf) | [Versão revisada](lista_1/2026_2_pedro_batsos_l1_v2.ipynb) · [Versão inicial](lista_1/2026_2_pedro_batsos_l1_v1.ipynb) |
+| **2 · Questões 15 a 24** | Morfologia matemática, filtragem gaussiana e realce, detecção de bordas, transformada de Hough e comparação de pontos de interesse. | [PDF](lista_2/lista_2.pdf) | [Versão revisada](lista_2/2026_2_pedro_batsos_l2_v2.ipynb) · [Versão inicial](lista_2/2026_2_pedro_batsos_l2_v1.ipynb) |
 
-Cada notebook deve reutilizar `data/dataset.zip`/`data/dataset/` e evitar cópias locais das imagens. Se uma lista precisar de dados adicionais, coloque-os em `data/lista_2/`, por exemplo.
+Na Lista 2, a versão revisada inclui a contagem de componentes nas moedas, a comparação de tempos e erros dos filtros e a busca de limiares por IoU. Na Q24, o SIFT é executado com OpenCV e o SURF com `mahotas`.
 
-## Execução
+## Como executar
 
-Na raiz do repositório:
+Na raiz do repositório, com Python 3.10 ou 3.11:
 
 ```bash
 python -m pip install -r requirements.txt
-jupyter notebook
+python -m notebook
 ```
 
-Abra os notebooks a partir da raiz do repositório ou da pasta da lista. O notebook da Lista 1 encontra `data/dataset.zip` automaticamente e extrai o dataset quando necessário.
-
-
-<img width="736" height="736" alt="image" src="https://github.com/user-attachments/assets/e2a6c3a2-21d0-4db2-a3c0-319f1a41e268" />
-
+Abra a versão revisada de cada lista e execute as células em ordem. As duas listas leem as imagens da pasta compartilhada `data/dataset/`. Se ela estiver ausente, extraia [`data/dataset.zip`](data/dataset.zip) em `data/` e confira que os arquivos de imagem ficaram diretamente em `data/dataset/`.
